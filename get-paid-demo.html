@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Get Paid: free interactive demo (sample data)</title>
+<meta name="description" content="Try the Get Paid daily who-to-chase list, the reminder stages and client ratings with sample data. Nothing is saved or sent.">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#2a313c;--tx:#e6edf3;--mut:#8b949e;--g:#2ea043;--r:#f85149;--o:#d29922}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:18px}
+.demo{background:#1f2a1f;border:1px solid #2e5a35;border-radius:10px;padding:10px 14px;margin-bottom:16px;font-size:13.5px}
+.demo a{color:#7ee787}
+h1{margin:0;font-size:26px}h1 span{color:var(--g)}.sub{color:var(--mut);margin:2px 0 14px}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.tab{background:none;border:0;color:var(--mut);padding:9px 12px;cursor:pointer;font:inherit;border-bottom:2px solid transparent}
+.tab.on{color:var(--tx);border-color:var(--g)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.st small{color:var(--mut);display:block;font-size:12px}.st b{font-size:20px}.st.bad{border-color:#6e2b2b;background:#2a1618}.st.bad b{color:#ff7b72}
+h2{font-size:18px;margin:6px 0 2px}.hint{color:var(--mut);margin:0 0 10px;font-size:13.5px}
+.row{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
+.head{display:flex;justify-content:space-between;align-items:center;padding:11px 14px;cursor:pointer;gap:8px;flex-wrap:wrap}
+.head small{color:var(--mut);display:block}
+.pill{font-size:12px;border-radius:99px;padding:2px 9px;margin-right:6px;font-weight:600}
+.late{background:#4b1d1d;color:#ff7b72}.brk{background:#4b3a12;color:#e3b341}.ok{background:#12351c;color:#56d364}
+.amt{font-weight:700}
+.body{border-top:1px solid var(--line);padding:12px 14px;display:none}.row.open .body{display:block}
+.stage{color:var(--mut);font-size:12.5px;margin-bottom:4px}
+input,textarea{width:100%;background:#0d1117;color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:8px;font:inherit}
+textarea{min-height:150px;resize:vertical}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+button.b,a.b{background:#21262d;color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;font:inherit;text-decoration:none}
+button.b.pri{background:var(--g);border-color:var(--g);color:#fff}
+.prom{display:flex;gap:8px;align-items:end;margin-top:10px;flex-wrap:wrap}.prom label{flex:1;min-width:150px;color:var(--mut);font-size:12.5px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:500;font-size:13px}
+.rate{display:inline-block;width:24px;height:24px;line-height:24px;text-align:center;border-radius:50%;font-weight:700;font-size:13px;color:#111}
+.A{background:#56d364}.B{background:#a5d667}.C{background:#e3b341}.D{background:#ff7b72}.N{background:#6e7681}
+.bar{height:14px;border-radius:7px;background:#2a313c;overflow:hidden}.bar i{display:block;height:100%;background:var(--r)}
+.foot{color:var(--mut);font-size:12.5px;margin-top:22px;text-align:center}
+.cta{display:inline-block;margin-top:8px;background:var(--g);color:#fff;text-decoration:none;padding:9px 14px;border-radius:8px;font-weight:600}
+@media(max-width:620px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style></head><body><div class="wrap">
+<div class="demo"><b>Free demo, sample data only.</b> Nothing here is saved, and nothing is sent. This page shows the Today list, the reminder stages, Promise to Pay, overdue aging and client ratings. The full tool is a separate one-file download that also has CSV import and export, plus backup and restore. I made Get Paid (Mohamed Ashraf). <a href="https://whop.com/the-super-employee-store/get-paid-daily-collections-manager/">Get Paid on Whop, $49.99 once</a>.</div>
+<h1>Get<span>Paid</span></h1><p class="sub">Get paid on time, without the awkward emails.</p>
+<div class="tabs"><button class="tab on" data-t="today">Today</button><button class="tab" data-t="aging">Overdue aging</button><button class="tab" data-t="clients">Clients</button></div>
+<div id="view"></div>
+<p class="foot">Demo date is fixed at Nov 26, 2026 so the sample numbers stay the same. English only. Does not create invoices and does not send emails automatically.</p>
+</div>
+<script>
+const TODAY=new Date('2026-11-26T00:00:00');
+let inv=[
+{id:'INV-003',c:'Nova Design',due:'2026-10-17',a:2300,promise:'2026-11-21',paid:false},
+{id:'INV-001',c:'Acme Studio',due:'2026-11-02',a:1200,promise:'',paid:false},
+{id:'INV-002',c:'Bright Bakery',due:'2026-11-17',a:450,promise:'',paid:false},
+{id:'INV-004',c:'Kite Labs',due:'2026-12-10',a:800,promise:'',paid:false}];
+const days=i=>Math.round((TODAY-new Date(i.due+'T00:00:00'))/864e5);
+const stageOf=d=>d<=0?0:d<=7?1:d<=14?2:d<=21?3:d<=45?4:5;
+const money=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const fmt=s=>new Date(s+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+const names=['','Friendly nudge','Gentle reminder','Firm reminder','Formal notice','Final notice'];
+function msg(i){const d=days(i),s=stageOf(d),n=i.c;const amt=money(i.a),due=fmt(i.due);
+const T={
+1:[`Quick reminder: invoice ${i.id}`,`Hi ${n},\n\nA quick reminder that invoice ${i.id} for ${amt} was due on ${due}. If it is already on its way, thank you!\n\nThanks,`],
+2:[`Reminder: invoice ${i.id}`,`Hi ${n},\n\nInvoice ${i.id} for ${amt} was due on ${due} and is now ${d} days late. Could you let me know when I can expect payment?\n\nThanks,`],
+3:[`Follow-up: invoice ${i.id} is overdue`,`Hello ${n},\n\nI have not yet received payment for invoice ${i.id} (${amt}, due ${due}, ${d} days late). Please send payment this week or tell me the date you plan to pay.\n\nThank you,`],
+4:[`Overdue invoice ${i.id}: payment required`,`Dear ${n},\n\nOur records show that invoice ${i.id} for ${amt}, due on ${due}, remains unpaid after ${d} days. Previous reminders have not received a response.\n\nPlease settle the full amount within 7 days of this message. If payment has already been sent, reply with the transfer details so I can reconcile it.\n\nSincerely,`],
+5:[`Final notice: invoice ${i.id}`,`Dear ${n},\n\nThis is a final notice for invoice ${i.id} for ${amt}, due on ${due} and now ${d} days overdue. If I do not receive payment or a written payment plan, I will have to pause further work.\n\nSincerely,`]}[s];return{s,subj:T[0],body:T[1]}}
+const open=new Set();
+function render(tab){const v=document.getElementById('view');
+const live=inv.filter(i=>!i.paid),od=live.filter(i=>days(i)>0);
+const broken=live.filter(i=>i.promise&&new Date(i.promise+'T00:00:00')<TODAY&&days(i)>0);
+if(tab==='today'){
+const out=live.reduce((s,i)=>s+i.a,0),ov=od.reduce((s,i)=>s+i.a,0);
+const list=od.slice().sort((a,b)=>(broken.includes(b)-broken.includes(a))||days(b)-days(a));
+v.innerHTML=`<div class="stats"><div class="st"><small>Outstanding</small><b>${money(out)}</b></div><div class="st bad"><small>Overdue (${od.length})</small><b>${money(ov)}</b></div><div class="st"><small>Collected in last 30 days</small><b>$0.00</b></div><div class="st ${broken.length?'bad':''}"><small>Broken promises</small><b>${broken.length}</b></div></div>
+<h2>Chase today</h2><p class="hint">Overdue, with broken promises first and then the most overdue. Open one to see the message.</p>`+
+(list.length?list.map(i=>{const d=days(i),m=msg(i),bk=broken.includes(i),pr=i.promise&&!bk;
+return `<div class="row ${open.has(i.id)?'open':''}" data-id="${i.id}"><div class="head"><div><b>${i.c}</b><small>${i.id}, due ${fmt(i.due)}</small></div><div><span class="pill late">${d} days overdue</span>${bk?`<span class="pill brk">Broken promise: ${fmt(i.promise)}</span>`:''}${pr?`<span class="pill ok">Promised: ${fmt(i.promise)}</span>`:''}<span class="amt">${money(i.a)}</span></div></div>
+<div class="body"><div class="stage">Stage ${m.s} of 5: ${names[m.s]}</div><input readonly value="${m.subj}"><textarea readonly style="margin-top:8px">${m.body}</textarea>
+<div class="prom"><label>Client promised to pay by<input type="date" value="${i.promise}" id="p-${i.id}"></label><button class="b" data-a="promise" data-id="${i.id}">Save promise</button></div>
+<div class="btns"><button class="b pri" data-a="copy" data-id="${i.id}">Copy message</button><a class="b" target="_blank" rel="noopener" href="mailto:?subject=${encodeURIComponent(m.subj)}&body=${encodeURIComponent(m.body)}">Open in email</a><a class="b" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(m.body)}">WhatsApp</a><button class="b" data-a="paid" data-id="${i.id}">Mark as paid</button></div></div></div>`}).join(''):'<p class="hint">Nobody to chase. Reload the page to reset the sample data.</p>');
+}else if(tab==='aging'){
+const B=[['1-7 days',1,7],['8-30 days',8,30],['31-60 days',31,60],['61-90 days',61,90],['90+ days',91,1e5]];
+const tot=od.reduce((s,i)=>s+i.a,0)||1;
+v.innerHTML=`<h2>Overdue aging</h2><p class="hint">Unpaid invoices grouped by how late they are.</p>`+B.map(([l,a,b])=>{const x=od.filter(i=>days(i)>=a&&days(i)<=b),s=x.reduce((t,i)=>t+i.a,0);
+return `<div class="row"><div class="head" style="cursor:default"><div style="width:110px"><b>${l}</b><small>${x.length} invoice(s)</small></div><div class="bar" style="flex:1;min-width:120px"><i style="width:${s/tot*100}%"></i></div><span class="amt">${money(s)}</span></div></div>`}).join('');
+}else{
+const cs=[...new Set(inv.map(i=>i.c))];
+v.innerHTML=`<h2>Clients</h2><p class="hint">Rated A to D by how late they pay.</p><table><tr><th>Client</th><th>Invoices</th><th>Outstanding</th><th>Avg. days late</th><th>Rating</th></tr>`+cs.map(c=>{const x=inv.filter(i=>i.c===c),u=x.filter(i=>!i.paid),ds=x.map(days).filter(d=>d>0),avg=ds.length?Math.round(ds.reduce((a,b)=>a+b,0)/ds.length):0;
+const r=!ds.length?'N':avg<=7?'A':avg<=14?'B':avg<=30?'C':'D';
+return `<tr><td>${c}</td><td>${x.length}</td><td>${money(u.reduce((s,i)=>s+i.a,0))}</td><td>${ds.length?avg+' days':'No history'}</td><td><span class="rate ${r}">${r==='N'?'-':r}</span></td></tr>`}).join('')+'</table><p class="hint" style="margin-top:10px">In this demo, A is up to 7 days late on average, B up to 14, C up to 30 and D more than 30.</p>';
+}}
+let tab='today';render(tab);
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');tab=b.dataset.t;render(tab)});
+document.getElementById('view').addEventListener('click',e=>{
+const t=e.target.closest('[data-a]');
+if(t){const i=inv.find(x=>x.id===t.dataset.id);
+if(t.dataset.a==='copy'){const m=msg(i);navigator.clipboard&&navigator.clipboard.writeText(m.subj+'\n\n'+m.body);t.textContent='Copied';return}
+if(t.dataset.a==='promise'){i.promise=document.getElementById('p-'+i.id).value;open.add(i.id);render(tab);return}
+if(t.dataset.a==='paid'){i.paid=true;render(tab);return}}
+if(e.target.closest('input,textarea,a'))return;
+const h=e.target.closest('.head');if(h&&tab==='today'){const r=h.parentElement,id=r.dataset.id;r.classList.toggle('open');r.classList.contains('open')?open.add(id):open.delete(id)}});
+</script></body></html>
