@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find your missing money: unpaid invoice calculator and The Open Challenge</title>
+<meta name="description" content="Add three numbers and see how much money is sitting in your unpaid invoices. Free calculator, free reminder template, and a public challenge on 100 overdue invoices. Get Paid is the full follow-up system, $49.99 once.">
+<meta property="og:title" content="Find your missing money">
+<meta property="og:description" content="A free calculator that shows what your unpaid invoices are really worth. Then try the 100-invoice challenge.">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#2a313c;--tx:#e6edf3;--mut:#8b949e;--g:#2ea043;--r:#f85149;--o:#d29922}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:26px 20px 60px}
+.label{display:inline-block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:#7ee787;border:1px solid #2e5a35;background:#1f2a1f;border-radius:99px;padding:4px 12px;margin-bottom:16px}
+h1{font-size:36px;line-height:1.15;margin:0 0 12px}
+h1 em{font-style:normal;color:var(--g)}
+.lede{font-size:18px;color:#c9d1d9;margin:0 0 18px}
+h2{font-size:21px;margin:38px 0 8px}
+h3{font-size:16px;margin:18px 0 6px}
+p{margin:0 0 12px}
+a{color:#7ee787}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0 8px}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.field label{display:block;font-size:13px;color:var(--mut);margin-bottom:6px}
+.field input,.field select{width:100%;background:#0d1117;color:var(--tx);border:1px solid var(--line);border-radius:9px;padding:11px 12px;font:inherit}
+.result{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.result .big{font-size:38px;font-weight:700;color:#56d364;line-height:1.1}
+.result .sub{color:var(--mut);font-size:14.5px;margin-top:4px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 6px}
+.btn{display:inline-block;text-decoration:none;border:0;border-radius:9px;padding:13px 20px;font-weight:600;font:inherit;font-weight:600;cursor:pointer}
+.btn.pri{background:var(--g);color:#fff}
+.btn.sec{background:#21262d;color:var(--tx);border:1px solid var(--line)}
+.note{color:var(--mut);font-size:13.5px;margin-top:6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:14px 0}
+pre.tpl{white-space:pre-wrap;background:#0d1117;border:1px solid var(--line);border-radius:10px;padding:14px;font:14px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;margin:10px 0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{position:relative;padding:0 0 18px 44px;margin:0}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:#1f2a1f;border:1px solid #2e5a35;color:#7ee787;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.steps b{display:block;margin-bottom:2px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 4px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.stat small{display:block;color:var(--mut);font-size:12.5px}
+.stat b{font-size:22px}
+.price{font-size:26px;font-weight:700;margin:6px 0 2px}
+ul.plain{padding-left:20px;margin:0 0 12px}
+ul.plain li{margin:5px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0}
+summary{cursor:pointer;font-weight:600}
+details p,details ul{margin-top:12px}
+.foot{color:var(--mut);font-size:13px;border-top:1px solid var(--line);margin-top:40px;padding-top:16px;line-height:1.7}
+@media(max-width:620px){h1{font-size:28px}.fields{grid-template-columns:1fr}.stats{grid-template-columns:1fr}}
+</style></head><body>
+<div class="wrap">
+
+<span class="label">The Open Challenge</span>
+<h1>Find your <em>missing money</em></h1>
+<p class="lede">Most businesses are owed more than they think. Three numbers show what is sitting in your unpaid invoices right now.</p>
+
+<div class="calc">
+  <div class="fields">
+    <div class="field"><label for="n">Overdue invoices</label><input id="n" type="number" min="0" step="1" placeholder="12" value="12"></div>
+    <div class="field"><label for="a">Average invoice amount ($)</label><input id="a" type="number" min="0" step="50" placeholder="850" value="850"></div>
+    <div class="field"><label for="d">How late, on average</label>
+      <select id="d">
+        <option value="1">Under 15 days</option>
+        <option value="2" selected>15 to 30 days</option>
+        <option value="3">31 to 60 days</option>
+        <option value="4">Over 60 days</option>
+      </select>
+    </div>
+  </div>
+  <div class="result">
+    <div class="sub">Uncollected right now</div>
+    <div class="big" id="total">$10,200</div>
+    <div class="sub" id="explain">12 overdue invoices at about $850 each.</div>
+  </div>
+  <div class="btns">
+    <button class="btn sec" id="copy">Copy my result</button>
+    <button class="btn sec" id="link">Copy a link to my result</button>
+    <a class="btn pri" href="#challenge">What to do about it</a>
+  </div>
+  <p class="note">Runs in your browser. Nothing is typed to a server, nothing is stored, and no account is needed. The link you copy holds the three numbers in the address itself.</p>
+</div>
+
+<h2>The first hour: one reminder, sent today</h2>
+<p>Pick the most overdue invoice and send this. It asks for a date, not an apology.</p>
+<pre class="tpl" id="tpl">Subject: Invoice [number] for [amount], due [date]
+
+Hi [name],
+
+Invoice [number] for [amount] was due on [date], and I have not received payment yet.
+
+Could you confirm the date you will pay it? If something has gone wrong on your side, tell me what it is and I will work with you on it.
+
+If the payment has already gone out, send me the transfer details and I will reconcile it today.
+
+Thank you,
+[your name]</pre>
+<div class="btns"><button class="btn sec" id="copytpl">Copy the template</button><a class="btn sec" href="/payment-reminder-email-templates/">More free reminder templates</a></div>
+
+<h2 id="challenge">Then test yourself: 100 overdue invoices</h2>
+<p>One reminder is easy. The hard part is the whole list: 100 overdue invoices, 20 broken payment promises, some of them 130 days late.</p>
+<div class="stats">
+  <div class="stat"><small>Overdue invoices</small><b>100</b></div>
+  <div class="stat"><small>Total owed (sample data)</small><b>$183,860</b></div>
+  <div class="stat"><small>Broken promises</small><b>20</b></div>
+</div>
+<p>The invoices are fictional. The mess is not. Open the demo, work the list the way you actually would, and record 60 to 90 seconds of what you do. I show the best entries on this page, with the person's permission.</p>
+<div class="btns"><a class="btn pri" href="/open-challenge-demo.html">Open the 100-invoice demo</a></div>
+
+<div class="card">
+<ol class="steps">
+  <li><b>Work the demo</b>Who you chase first, what you write, what you do about the broken promises. Show your thinking, not a perfect answer.</li>
+  <li><b>Record 60 to 90 seconds</b>A screen recording with your voice, or just typing. Whatever is easier.</li>
+  <li><b>Send the link</b>Email it to <a href="mailto:mohamed.ashraf.makaty22@gmail.com?subject=Open%20Challenge%20entry">mohamed.ashraf.makaty22@gmail.com</a> with your name, what you do, and how you want to be credited. A YouTube, Drive, Loom or Vimeo link is fine if it opens without a login.</li>
+</ol>
+</div>
+
+<div class="card">
+<p><b>Nothing is published without your written OK.</b> I reply to every entry. If yours is one I would like to show, I ask first and wait for your written permission. If you say no, or never answer, the video stays unpublished and I do not share it anywhere.</p>
+<ul class="plain">
+  <li>Free to enter. No purchase, no fee, no sponsorship, nothing to sign up for.</li>
+  <li>Business owners, accountants, bookkeepers and freelancers, in English.</li>
+  <li>One entry per person. The video link has to open without a login.</li>
+  <li>What you get is your approach shown on this page, credited the way you ask, with a link to your profile if you want one. There is no cash prize and no prize of any kind.</li>
+  <li>Bring another business owner in if you know one who chases invoices all day. Their entry counts as their own.</li>
+</ul>
+</div>
+
+<h2>Get Paid: the full follow-up system</h2>
+<p>Chasing late payments is awkward, and forgetting to do it costs you money. Get Paid tells you exactly who to follow up with each day and writes the message for you.</p>
+<p><b>What you get</b></p>
+<ul class="plain">
+  <li>A daily "who to chase" list, with the most overdue first</li>
+  <li>Reminder messages in 5 stages, from friendly to final notice, picked by how late the invoice is</li>
+  <li>Copy the message, or open it in email or WhatsApp</li>
+  <li>Promise to Pay: record the date a client promised to pay and see broken promises</li>
+  <li>Overdue aging: unpaid invoices grouped by 1-7, 8-30, 31-60, 61-90 and 90+ days</li>
+  <li>Monthly collection-rate chart</li>
+  <li>Client ratings from A to D based on how late they pay</li>
+  <li>CSV import and export, plus backup and restore</li>
+</ul>
+<p><b>How it works</b><br>Open the file in Chrome, Safari, or Edge. Add your invoices. Your data stays on your own device, so there is no account, no server, and no subscription.</p>
+<p>Please note: Get Paid helps you track and chase invoices. It does not create invoices and does not send emails automatically.</p>
+<p class="price"><span data-price>$49.99</span>, one-time purchase</p>
+<p class="note">English only. The demo above is a preview: no export, no import, no saving. The full tool is a separate one-file download.</p>
+<div class="btns"><a class="btn pri" href="https://whop.com/the-super-employee-store/get-paid-daily-collections-manager/">Get Paid on Whop, <span data-price>$49.99</span> once</a></div>
+
+<details>
+<summary>The demo, in plain terms</summary>
+<p>100 overdue invoices and 12 already-paid invoices, all invented. The demo date is fixed at Dec 7, 2026, so the numbers stay the same for everyone. You can open an invoice to read the reminder message the tool writes for that stage, copy it, and mark an invoice as paid to see the list shrink. Reloading the page resets everything.</p>
+<p>What it cannot do: save anything, export anything, import your invoices, or connect to your email. That is on purpose. It is a preview, not a free copy of the product.</p>
+</details>
+
+<p class="foot">
+The Open Challenge is run by Mohamed Ashraf, the maker of Get Paid. The invoices, clients and amounts in the demo are fictional, and no real business is named. The calculator only runs in your browser.<br>
+Questions: <a href="mailto:mohamed.ashraf.makaty22@gmail.com?subject=Open%20Challenge">mohamed.ashraf.makaty22@gmail.com</a>
+</p>
+
+</div>
+<script>
+/* Single source of truth for the price. Change this one value and every price on the page follows. */
+const PRICE = "$49.99";
+document.querySelectorAll("[data-price]").forEach(function(el){ el.textContent = PRICE; });
+
+(function(){
+  var n=document.getElementById('n'), a=document.getElementById('a'), d=document.getElementById('d');
+  var total=document.getElementById('total'), explain=document.getElementById('explain');
+  var money=function(v){ return '$'+Math.round(v).toLocaleString('en-US'); };
+  var lateText={1:'under 15 days late',2:'15 to 30 days late',3:'31 to 60 days late',4:'over 60 days late'};
+  function read(){ return {n:Math.max(0,Math.round(Number(n.value)||0)), a:Math.max(0,Math.round(Number(a.value)||0)), d:Number(d.value)||2}; }
+  function show(){
+    var v=read(), t=v.n*v.a;
+    total.textContent=money(t);
+    if(!v.n||!v.a){ explain.textContent='Add your overdue invoices and the average amount to see the total.'; return; }
+    explain.textContent=v.n+(v.n===1?' overdue invoice':' overdue invoices')+' at about '+money(v.a)+' each, '+lateText[v.d]+'. That is money for work you already did.';
+  }
+  function syncHash(){
+    var v=read();
+    try{ history.replaceState(null,'','#n='+v.n+'&a='+v.a+'&d='+v.d); }catch(e){}
+  }
+  function fromHash(){
+    var h=location.hash.replace(/^#/,'');
+    if(!h||h.indexOf('=')<0) return;
+    var p={}; h.split('&').forEach(function(kv){ var s=kv.split('='); p[s[0]]=s[1]; });
+    if(p.n!==undefined) n.value=p.n;
+    if(p.a!==undefined) a.value=p.a;
+    if(p.d!==undefined) d.value=p.d;
+  }
+  fromHash(); show();
+  [n,a,d].forEach(function(el){ el.addEventListener('input',function(){ show(); syncHash(); }); el.addEventListener('change',function(){ show(); syncHash(); }); });
+  document.getElementById('copy').addEventListener('click',function(){
+    var v=read(), t=v.n*v.a;
+    var txt='My unpaid invoices add up to '+money(t)+': '+v.n+' overdue invoices at about '+money(v.a)+' each, '+lateText[v.d]+'.';
+    var b=this;
+    navigator.clipboard.writeText(txt).then(function(){ b.textContent='Copied'; setTimeout(function(){ b.textContent='Copy my result'; },1500); });
+  });
+  document.getElementById('link').addEventListener('click',function(){
+    syncHash(); var b=this;
+    navigator.clipboard.writeText(location.href).then(function(){ b.textContent='Link copied'; setTimeout(function(){ b.textContent='Copy a link to my result'; },1500); });
+  });
+  document.getElementById('copytpl').addEventListener('click',function(){
+    var b=this;
+    navigator.clipboard.writeText(document.getElementById('tpl').textContent).then(function(){ b.textContent='Template copied'; setTimeout(function(){ b.textContent='Copy the template'; },1500); });
+  });
+})();
+</script>
+</body></html>
