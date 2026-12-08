@@ -1,43 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url>
-<loc>https://superemployeestore.github.io/</loc>
-</url>
-<url>
-<loc>https://superemployeestore.github.io/payment-reminder-email-templates/</loc>
-</url>
-<url>
-<loc>https://superemployeestore.github.io/client-paid-part-of-invoice/</loc>
-</url>
-<url>
-<loc>https://superemployeestore.github.io/how-to-follow-up-on-an-overdue-invoice/</loc>
-</url>
-<url>
-<loc>https://superemployeestore.github.io/late-payment-fee-wording/</loc>
-</url>
-<url>
-<loc>https://superemployeestore.github.io/late-invoice-follow-up-templates/</loc>
-</url>
-<url>
-<loc>https://superemployeestore.github.io/get-paid-vs-spreadsheet/</loc>
-</url>
-<url>
-<loc>https://superemployeestore.github.io/how-to-ask-for-payment-politely-email/</loc>
-</url>
-<url>
-<loc>https://superemployeestore.github.io/final-notice-letter-for-unpaid-invoice/</loc>
-</url>
-<url>
-<loc>https://superemployeestore.github.io/client-not-paying-invoice-what-to-do/</loc>
-</url>
-<url>
-<loc>https://superemployeestore.github.io/ask-client-when-they-will-pay/</loc>
-</url>
-<url>
-<loc>https://superemployeestore.github.io/stop-chasing-late-payments/</loc>
-</url>
-  <url><loc>https://superemployeestore.github.io/get-paid-affiliates.html</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://superemployeestore.github.io/unpaid-invoice-calculator.html</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://superemployeestore.github.io/open-challenge.html</loc></url>
-  <url><loc>https://superemployeestore.github.io/open-challenge-demo.html</loc></url>
+<url><loc>https://superemployeestore.github.io/</loc></url>
+<url><loc>https://superemployeestore.github.io/payment-reminder-email-templates/</loc></url>
+<url><loc>https://superemployeestore.github.io/client-paid-part-of-invoice/</loc></url>
+<url><loc>https://superemployeestore.github.io/how-to-follow-up-on-an-overdue-invoice/</loc></url>
+<url><loc>https://superemployeestore.github.io/late-payment-fee-wording/</loc></url>
+<url><loc>https://superemployeestore.github.io/late-invoice-follow-up-templates/</loc></url>
+<url><loc>https://superemployeestore.github.io/get-paid-vs-spreadsheet/</loc></url>
+<url><loc>https://superemployeestore.github.io/how-to-ask-for-payment-politely-email/</loc></url>
+<url><loc>https://superemployeestore.github.io/final-notice-letter-for-unpaid-invoice/</loc></url>
+<url><loc>https://superemployeestore.github.io/client-not-paying-invoice-what-to-do/</loc></url>
+<url><loc>https://superemployeestore.github.io/ask-client-when-they-will-pay/</loc></url>
+<url><loc>https://superemployeestore.github.io/stop-chasing-late-payments/</loc></url>
+<url><loc>https://superemployeestore.github.io/get-paid-affiliates.html</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://superemployeestore.github.io/unpaid-invoice-calculator.html</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://superemployeestore.github.io/open-challenge.html</loc></url>
+<url><loc>https://superemployeestore.github.io/open-challenge-demo.html</loc></url>
+<url><loc>https://superemployeestore.github.io/how-to-chase-unpaid-invoices.html</loc></url>
+<url><loc>https://superemployeestore.github.io/overdue-invoice-reminder-templates.html</loc></url>
+<url><loc>https://superemployeestore.github.io/invoice-payment-follow-up-tracker.html</loc></url>
+<url><loc>https://superemployeestore.github.io/freelancer-payment-tracking.html</loc></url>
 </urlset>
