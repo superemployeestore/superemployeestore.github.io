@@ -1,0 +1,17 @@
+# Get Paid
+
+> Get Paid is an offline, single-file HTML tool for following up on unpaid invoices. It shows a daily "who to chase" list (most overdue first), five reminder stages with wording to copy, and promise-to-pay tracking. It does not create invoices, take payments or send emails. English only. Data stays on the user's computer. $49.99 one-time, sold on Whop. Made by Mohamed Ashraf, The Super Employee Store.
+
+## Product
+- [Get Paid on Whop](https://whop.com/the-super-employee-store/get-paid-daily-collections-manager/): the only place to buy it
+- [Home](https://superemployeestore.github.io/): overview of what it does and does not do
+
+## Free guides
+- [Payment reminder email templates](https://superemployeestore.github.io/payment-reminder-email-templates/): five copy-and-paste emails, friendly to final notice
+- [How to follow up on an overdue invoice](https://superemployeestore.github.io/how-to-follow-up-on-an-overdue-invoice/): a simple schedule and rules
+- [Client paid only part of an invoice](https://superemployeestore.github.io/client-paid-part-of-invoice/): check, record, confirm the balance
+- [Late payment fee wording](https://superemployeestore.github.io/late-payment-fee-wording/): general information, not legal advice
+- [Late invoice follow-up templates](https://superemployeestore.github.io/late-invoice-follow-up-templates/): five-step routine and wording
+
+## Comparison
+- [Get Paid vs a spreadsheet](https://superemployeestore.github.io/get-paid-vs-spreadsheet/): honest tradeoffs and FAQ
