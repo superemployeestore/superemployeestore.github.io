@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FitPlan Pro — Workout &amp; Meal Plan Generator, $29.99 Once</title>
+<meta name="description" content="Enter your stats and get a complete workout and meal plan with calories, macros and meals in about 30 seconds. $29.99 once, no subscription. Buy on Whop.">
+<link rel="canonical" href="https://fitplanpro.dpdns.org/fitplan/">
+<link rel="icon" type="image/png" href="https://fitplanpro.dpdns.org/1-fitplan-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FitPlan Pro — workout and meal plan in 30 seconds">
+<meta property="og:description" content="A complete workout and meal plan with calories, macros and meals in about 30 seconds. $29.99 once, no subscription.">
+<meta property="og:url" content="https://fitplanpro.dpdns.org/fitplan/">
+<meta property="og:image" content="https://fitplanpro.dpdns.org/1-fitplan-icon.png">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    --ink:#0d120f; --panel:#131a15; --panel-2:#182119; --line:#26332a;
+    --text:#e9f1ea; --muted:#a7b8ab; --green:#46b16b; --green-dark:#2f8b50;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--ink); color:var(--text);
+    font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--green)}
+  img{max-width:100%}
+  .wrap{width:100%; max-width:980px; margin:0 auto; padding:0 20px}
+  header.site{position:sticky; top:0; z-index:10; background:rgba(13,18,15,.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--line)}
+  header.site .wrap{display:flex; align-items:center; gap:10px; height:58px}
+  .brand{display:flex; align-items:center; gap:9px; color:var(--text); text-decoration:none; font-weight:700; letter-spacing:-.01em}
+  .brand img{width:30px; height:30px; border-radius:8px}
+  header.site .head-cta{margin-left:auto}
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    background:var(--green); color:#06210f; text-decoration:none; font-weight:700;
+    padding:16px 24px; border-radius:12px; border:1px solid var(--green); font-size:17px;
+    transition:background .15s ease;
+  }
+  .btn:hover{background:var(--green-dark); color:#fff}
+  .btn.small{padding:9px 14px; font-size:14.5px; border-radius:9px}
+  .btn.block{display:flex; width:100%}
+  .hero{padding:44px 0 40px; border-bottom:1px solid var(--line)}
+  .kicker{color:var(--green); font-weight:700; letter-spacing:.09em; text-transform:uppercase; font-size:12px; margin:0 0 12px}
+  h1{font-size:clamp(38px,11vw,56px); line-height:1.02; letter-spacing:-.03em; margin:0 0 14px}
+  .lede{font-size:18.5px; color:var(--muted); margin:0 0 22px; max-width:32em}
+  .price-line{display:flex; flex-wrap:wrap; align-items:baseline; gap:10px; margin:0 0 20px}
+  .price{font-size:28px; font-weight:800; letter-spacing:-.02em}
+  .price-note{color:var(--muted); font-size:15px}
+  .cta-row{display:flex; flex-direction:column; gap:10px; max-width:420px}
+  .textlink{color:var(--green); text-decoration:none; font-weight:600; padding:12px 0; text-align:center}
+  .textlink:hover{text-decoration:underline}
+  section{padding:46px 0; border-bottom:1px solid var(--line)}
+  h2{font-size:clamp(24px,6vw,32px); letter-spacing:-.02em; margin:0 0 10px}
+  .section-lede{color:var(--muted); margin:0 0 26px; max-width:40em}
+  .video-frame{position:relative; width:100%; max-width:360px; margin:0 auto; aspect-ratio:9/16; border-radius:16px; overflow:hidden; border:1px solid var(--line); background:#000}
+  .video-frame iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+  .video-caption{color:var(--muted); font-size:14.5px; text-align:center; max-width:34em; margin:14px auto 0}
+  .features{list-style:none; margin:0; padding:0; display:grid; gap:12px}
+  .feature{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px 18px 16px}
+  .feature h3{font-size:16.5px; margin:0 0 8px; letter-spacing:-.01em; display:flex; gap:10px; align-items:baseline}
+  .feature .num{color:var(--green); font-size:13px; font-weight:700; min-width:18px}
+  .feature ul{margin:0; padding-left:18px; color:var(--muted); font-size:15.5px}
+  .feature li{margin:5px 0}
+  .who{list-style:none; margin:0; padding:0; display:grid; gap:10px}
+  .who li{background:var(--panel-2); border:1px solid var(--line); border-radius:12px; padding:14px 16px; font-size:16px}
+  .buy-box{background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:24px}
+  .buy-box .price{font-size:40px}
+  .fine{color:var(--muted); font-size:14px; margin:12px 0 0}
+  footer.site{padding:34px 0 46px; color:var(--muted); font-size:14.5px}
+  footer.site .links{display:flex; flex-wrap:wrap; gap:14px 20px; margin:0 0 14px}
+  footer.site a{color:var(--muted); text-decoration:none}
+  footer.site a:hover{color:var(--green)}
+  @media (min-width:760px){
+    .hero{padding:64px 0 56px}
+    .cta-row{flex-direction:row; align-items:center; max-width:none}
+    .textlink{text-align:left; padding:14px 6px}
+    .features{grid-template-columns:1fr 1fr}
+    .video-frame{max-width:380px}
+    .buy-box{display:grid; grid-template-columns:1fr auto; gap:24px; align-items:center}
+    .buy-box .cta-row{max-width:320px}
+  }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="https://fitplanpro.dpdns.org/">
+      <img src="https://fitplanpro.dpdns.org/1-fitplan-icon.png" alt="FitPlan Pro" width="30" height="30">
+      FitPlan Pro
+    </a>
+    <div class="head-cta">
+      <a class="btn small" href="https://whop.com/the-super-employee-store/workout-meal-plan-generator-ready-in-30-seconds/" rel="noopener">Buy — $29.99</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <p class="kicker">Workout &amp; meal plan generator</p>
+      <h1>FitPlan Pro</h1>
+      <p class="lede">Enter your stats and get a complete workout and meal plan, with calories, macros and meals, in about 30 seconds.</p>
+      <div class="price-line">
+        <span class="price">$29.99 once</span>
+        <span class="price-note">No subscription.</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn block" href="https://whop.com/the-super-employee-store/workout-meal-plan-generator-ready-in-30-seconds/" rel="noopener">Get FitPlan Pro on Whop</a>
+        <a class="textlink" href="#video">Watch the video</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="video">
+    <div class="wrap">
+      <h2>FitPlan Pro in 31 seconds</h2>
+      <p class="section-lede">Sam's trainer opens FitPlan Pro, enters his stats, picks fat loss and sets three gym days. The plan updates as he types.</p>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/uT2xSvF7KW4" title="FitPlan Pro in 31 seconds" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <p class="video-caption">An illustrated story, not a screen recording of the app. <a href="https://www.youtube.com/shorts/uT2xSvF7KW4" rel="noopener">Open it on YouTube</a>.</p>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>Everything it does</h2>
+      <p class="section-lede">The eleven features, listed in full.</p>
+      <ol class="features">
+        <li class="feature">
+          <h3><span class="num">1</span>A complete plan in 30 seconds</h3>
+          <ul>
+            <li>Enter the stats and get a full, ready-to-use plan, instead of two hours of manual work.</li>
+            <li>The plan updates instantly as you change any input.</li>
+          </ul>
+        </li>
+        <li class="feature">
+          <h3><span class="num">2</span>For men and women</h3>
+          <ul>
+            <li>Men: push, pull and legs split.</li>
+            <li>Women: more focus on legs and glutes.</li>
+            <li>Calories are calculated from sex, age, height and weight.</li>
+          </ul>
+        </li>
+        <li class="feature">
+          <h3><span class="num">3</span>Calories and macros</h3>
+          <ul>
+            <li>Daily calories matched to the goal.</li>
+            <li>Protein, carbs and fat in grams.</li>
+            <li>A donut chart showing the macro split.</li>
+            <li>Estimated daily maintenance calories.</li>
+            <li>Daily water target.</li>
+            <li>Expected weekly weight change.</li>
+          </ul>
+        </li>
+        <li class="feature">
+          <h3><span class="num">4</span>Goals</h3>
+          <ul>
+            <li>Fat loss.</li>
+            <li>Muscle gain.</li>
+            <li>Body recomposition.</li>
+            <li>General fitness.</li>
+          </ul>
+        </li>
+        <li class="feature">
+          <h3><span class="num">5</span>Training schedule</h3>
+          <ul>
+            <li>2 to 6 training days per week.</li>
+            <li>A week-at-a-glance view of training and rest days.</li>
+            <li>Each day lists exercises with sets and reps.</li>
+            <li>Gym or home workouts.</li>
+            <li>Beginner, intermediate and advanced levels, with rest times between sets.</li>
+          </ul>
+        </li>
+        <li class="feature">
+          <h3><span class="num">6</span>Nutrition</h3>
+          <ul>
+            <li>4 meals: breakfast, lunch, dinner and a snack.</li>
+            <li>Each meal shows calories, macros and food examples.</li>
+          </ul>
+        </li>
+        <li class="feature">
+          <h3><span class="num">7</span>Habit tips</h3>
+          <ul>
+            <li>Water, sleep and gradual progressive overload.</li>
+            <li>Weekly weigh-ins and measurements.</li>
+            <li>A tip for women about lifting heavy.</li>
+          </ul>
+        </li>
+        <li class="feature">
+          <h3><span class="num">8</span>Coach branding (optional)</h3>
+          <ul>
+            <li>Upload your own logo, shown on the plan and in print.</li>
+            <li>Your name or brand name.</li>
+            <li>A brand colour you choose.</li>
+            <li>Your WhatsApp number on the plan.</li>
+          </ul>
+        </li>
+        <li class="feature">
+          <h3><span class="num">9</span>Sharing</h3>
+          <ul>
+            <li>Copy the plan as text.</li>
+            <li>Send it to the client on WhatsApp.</li>
+            <li>Save it as a PDF in A4 format.</li>
+          </ul>
+        </li>
+        <li class="feature">
+          <h3><span class="num">10</span>Client management</h3>
+          <ul>
+            <li>Save up to 50 clients and reopen them anytime.</li>
+            <li>Copy a backup and restore it whenever you want.</li>
+          </ul>
+        </li>
+        <li class="feature">
+          <h3><span class="num">11</span>Easy to use</h3>
+          <ul>
+            <li>Works on phone and desktop.</li>
+            <li>Light and dark mode.</li>
+            <li>Metric (kg, cm) or imperial (lb, in) units.</li>
+            <li>Made for coaches and for anyone who trains for themselves.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="who">
+    <div class="wrap">
+      <h2>Who it is for</h2>
+      <ul class="who">
+        <li>You train yourself and want a plan that matches your goal, your days and your equipment.</li>
+        <li>You want to lose weight and follow a plan with the numbers already worked out.</li>
+        <li>You coach people and want to hand a client a complete plan under your own brand.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="price">
+    <div class="wrap">
+      <div class="buy-box">
+        <div>
+          <h2>One payment</h2>
+          <p class="price">$29.99 once</p>
+          <p class="section-lede" style="margin-bottom:0">No subscription. All eleven features, up to 50 clients, and your own branding on every plan.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn block" href="https://whop.com/the-super-employee-store/workout-meal-plan-generator-ready-in-30-seconds/" rel="noopener">Buy on Whop</a>
+        </div>
+      </div>
+      <p class="fine">The purchase is completed on Whop. Payment, delivery of the file and updates are handled there.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="links">
+      <a href="https://whop.com/the-super-employee-store/workout-meal-plan-generator-ready-in-30-seconds/" rel="noopener">FitPlan Pro on Whop</a>
+      <a href="https://www.youtube.com/@getfitplanpro" rel="noopener">YouTube</a>
+      <a href="https://fitplanpro.dpdns.org/fitplan-terms.html">Terms</a>
+      <a href="https://fitplanpro.dpdns.org/fitplan-privacy.html">Privacy</a>
+      <a href="mailto:support@fitplanpro.dpdns.org">support@fitplanpro.dpdns.org</a>
+    </div>
+    <p>FitPlan Pro. Sold on Whop.</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "FitPlan Pro",
+  "description": "A workout and meal plan generator: enter your stats and get a complete plan with calories, macros and meals in about 30 seconds.",
+  "image": "https://fitplanpro.dpdns.org/1-fitplan-icon.png",
+  "url": "https://fitplanpro.dpdns.org/fitplan/",
+  "offers": {
+    "@type": "Offer",
+    "price": "29.99",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://whop.com/the-super-employee-store/workout-meal-plan-generator-ready-in-30-seconds/"
+  }
+}
+</script>
+</body>
+</html>
