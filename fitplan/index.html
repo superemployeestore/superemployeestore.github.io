@@ -52,7 +52,7 @@
   .cta-row{display:flex; flex-direction:column; gap:10px; max-width:420px}
   .textlink{color:var(--green); text-decoration:none; font-weight:600; padding:12px 0; text-align:center}
   .textlink:hover{text-decoration:underline}
-  section{padding:46px 0; border-bottom:1px solid var(--line)}
+  section{padding:46px 0; border-bottom:1px solid var(--line); scroll-margin-top:70px}
   h2{font-size:clamp(24px,6vw,32px); letter-spacing:-.02em; margin:0 0 10px}
   .section-lede{color:var(--muted); margin:0 0 26px; max-width:40em}
   .video-frame{position:relative; width:100%; max-width:360px; margin:0 auto; aspect-ratio:9/16; border-radius:16px; overflow:hidden; border:1px solid var(--line); background:#000}
@@ -76,7 +76,8 @@
   @media (min-width:760px){
     .hero{padding:64px 0 56px}
     .cta-row{flex-direction:row; align-items:center; max-width:none}
-    .textlink{text-align:left; padding:14px 6px}
+    .cta-row .btn.block{width:auto; flex:0 0 auto}
+    .textlink{text-align:left; padding:14px 6px; white-space:nowrap}
     .features{grid-template-columns:1fr 1fr}
     .video-frame{max-width:380px}
     .buy-box{display:grid; grid-template-columns:1fr auto; gap:24px; align-items:center}
