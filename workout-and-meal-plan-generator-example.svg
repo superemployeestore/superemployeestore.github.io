@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img">
+<title>Workout and meal plan generator example: training week and meals from one set of inputs</title><desc>Example plan layout: a four day training week and four meals with calories and macros, both built from the same inputs by FitPlan Pro.</desc>
+<rect x="0" y="0" width="1200" height="760" rx="0" fill="#ffffff"/>
+<text x="48" y="64" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#2f8b50" font-weight="bold" text-anchor="start" letter-spacing="2.5">EXAMPLE PLAN</text>
+<text x="48" y="110" font-family="Helvetica, Arial, sans-serif" font-size="42" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Workout and meal plan generator: one set of</text>
+<text x="48" y="158" font-family="Helvetica, Arial, sans-serif" font-size="42" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">inputs, both halves</text>
+<text x="48" y="208" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#4a5a50" font-weight="normal" text-anchor="start" letter-spacing="0">Male, 32, 180 cm, 82 kg, fat loss, 4 gym days, intermediate level.</text>
+<rect x="48" y="225" width="190" height="74" rx="12" fill="#eef4ef" stroke="#d6e3d9"/>
+<text x="64" y="257" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">2,100</text>
+<text x="64" y="281" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#4a5a50" font-weight="normal" text-anchor="start" letter-spacing="0">kcal per day</text>
+<rect x="252" y="225" width="252" height="74" rx="12" fill="#eef4ef" stroke="#d6e3d9"/>
+<text x="268" y="257" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">165 / 225 / 60</text>
+<text x="268" y="281" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#4a5a50" font-weight="normal" text-anchor="start" letter-spacing="0">P / C / F grams</text>
+<rect x="518" y="225" width="190" height="74" rx="12" fill="#eef4ef" stroke="#d6e3d9"/>
+<text x="534" y="257" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">4 days</text>
+<text x="534" y="281" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#4a5a50" font-weight="normal" text-anchor="start" letter-spacing="0">training, 3 rest</text>
+<rect x="722" y="225" width="190" height="74" rx="12" fill="#eef4ef" stroke="#d6e3d9"/>
+<text x="738" y="257" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">-0.5 kg</text>
+<text x="738" y="281" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#4a5a50" font-weight="normal" text-anchor="start" letter-spacing="0">expected per week</text>
+<text x="48" y="331" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Training week</text>
+<text x="620" y="331" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Meals</text>
+<text x="48" y="359" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Day 1</text>
+<text x="178" y="359" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">Upper A</text>
+<text x="360" y="359" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">5 exercises</text>
+<rect x="48" y="373" width="500.0" height="1" rx="0" fill="#e2e8e3"/>
+<text x="48" y="397" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Day 2</text>
+<text x="178" y="397" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">Lower A</text>
+<text x="360" y="397" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">5 exercises</text>
+<rect x="48" y="411" width="500.0" height="1" rx="0" fill="#e2e8e3"/>
+<text x="48" y="435" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Day 3</text>
+<text x="178" y="435" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#8b978f" font-weight="normal" text-anchor="start" letter-spacing="0">Rest</text>
+<text x="360" y="435" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#8b978f" font-weight="normal" text-anchor="start" letter-spacing="0">-</text>
+<rect x="48" y="449" width="500.0" height="1" rx="0" fill="#e2e8e3"/>
+<text x="48" y="473" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Day 4</text>
+<text x="178" y="473" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">Upper B</text>
+<text x="360" y="473" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">5 exercises</text>
+<rect x="48" y="487" width="500.0" height="1" rx="0" fill="#e2e8e3"/>
+<text x="48" y="511" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Day 5</text>
+<text x="178" y="511" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">Lower B</text>
+<text x="360" y="511" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">5 exercises</text>
+<rect x="48" y="525" width="500.0" height="1" rx="0" fill="#e2e8e3"/>
+<text x="48" y="549" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Day 6</text>
+<text x="178" y="549" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#8b978f" font-weight="normal" text-anchor="start" letter-spacing="0">Rest</text>
+<text x="360" y="549" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#8b978f" font-weight="normal" text-anchor="start" letter-spacing="0">-</text>
+<rect x="48" y="563" width="500.0" height="1" rx="0" fill="#e2e8e3"/>
+<text x="48" y="587" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Day 7</text>
+<text x="178" y="587" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#8b978f" font-weight="normal" text-anchor="start" letter-spacing="0">Rest</text>
+<text x="360" y="587" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#8b978f" font-weight="normal" text-anchor="start" letter-spacing="0">-</text>
+<rect x="48" y="601" width="500.0" height="1" rx="0" fill="#e2e8e3"/>
+<text x="620" y="359" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Breakfast</text>
+<text x="800" y="359" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">520 kcal</text>
+<text x="940" y="359" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">35 / 65 / 15</text>
+<rect x="620" y="373" width="500.0" height="1" rx="0" fill="#e2e8e3"/>
+<text x="620" y="397" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Lunch</text>
+<text x="800" y="397" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">650 kcal</text>
+<text x="940" y="397" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">55 / 70 / 15</text>
+<rect x="620" y="411" width="500.0" height="1" rx="0" fill="#e2e8e3"/>
+<text x="620" y="435" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Dinner</text>
+<text x="800" y="435" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">650 kcal</text>
+<text x="940" y="435" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">50 / 60 / 25</text>
+<rect x="620" y="449" width="500.0" height="1" rx="0" fill="#e2e8e3"/>
+<text x="620" y="473" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Snack</text>
+<text x="800" y="473" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">280 kcal</text>
+<text x="940" y="473" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="normal" text-anchor="start" letter-spacing="0">25 / 30 / 5</text>
+<rect x="620" y="487" width="500.0" height="1" rx="0" fill="#e2e8e3"/>
+<text x="620" y="511" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">Total</text>
+<text x="800" y="511" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">2,100 kcal</text>
+<text x="940" y="511" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#12211a" font-weight="bold" text-anchor="start" letter-spacing="0">165 / 225 / 60</text>
+<rect x="620" y="525" width="500.0" height="1" rx="0" fill="#e2e8e3"/>
+<text x="620" y="631" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#6b7a70" font-weight="normal" text-anchor="start" letter-spacing="0">Each day lists exercises with sets, reps and rest times.</text>
+<text x="48" y="665" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#6b7a70" font-weight="normal" text-anchor="start" letter-spacing="0">Both halves come from the same inputs, so changing the training days changes the calories and the meals.</text>
+<rect x="48" y="702" width="1104" height="1" rx="0" fill="#e2e8e3"/>
+<text x="48" y="728" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#6b7a70" font-weight="normal" text-anchor="start" letter-spacing="0">Illustrative example of the plan layout FitPlan Pro fills in from these inputs. Not a customer result.</text>
+</svg>
