@@ -11,19 +11,17 @@
 <script>
 (function () {
   var dest = "https://fitplanpro.dpdns.org/get-paid.html?utm_source=quora&utm_medium=social&utm_campaign=go-links";
-  var slug = "quora";
   var base = "https://abacus.jasoncameron.dev/hit/fitplanpro-go/go-";
   var d = new Date();
   var day = d.getUTCFullYear() + "-" + String(d.getUTCMonth() + 1).padStart(2, "0") + "-" + String(d.getUTCDate()).padStart(2, "0");
   function ping(url) {
     try {
-      if (navigator.sendBeacon) { navigator.sendBeacon(url); return; }
       fetch(url, { mode: "no-cors", keepalive: true, cache: "no-store" }).catch(function () {});
     } catch (e) {}
   }
-  ping(base + slug);
-  ping(base + slug + "-" + day);
-  window.location.replace(dest);
+  ping(base + "quora");
+  ping(base + "quora-" + day);
+  setTimeout(function () { window.location.replace(dest); }, 350);
 })();
 </script>
 </head>
