@@ -14,14 +14,22 @@
   var base = "https://abacus.jasoncameron.dev/hit/fitplanpro-go/go-";
   var d = new Date();
   var day = d.getUTCFullYear() + "-" + String(d.getUTCMonth() + 1).padStart(2, "0") + "-" + String(d.getUTCDate()).padStart(2, "0");
+  var sent = false;
+  function go() {
+    if (sent) return;
+    sent = true;
+    window.location.replace(dest);
+  }
   function ping(url) {
     try {
-      fetch(url, { mode: "no-cors", keepalive: true, cache: "no-store" }).catch(function () {});
-    } catch (e) {}
+      return fetch(url, { mode: "no-cors", cache: "no-store" }).catch(function () {});
+    } catch (e) { return Promise.resolve(); }
   }
-  ping(base + "tiktok");
-  ping(base + "tiktok-" + day);
-  setTimeout(function () { window.location.replace(dest); }, 350);
+  setTimeout(go, 1500);
+  Promise.race([
+    Promise.all([ping(base + "tiktok"), ping(base + "tiktok-" + day)]),
+    new Promise(function (r) { setTimeout(r, 900); })
+  ]).then(go, go);
 })();
 </script>
 </head>
