@@ -1,0 +1,45 @@
+{
+  "generated": "2026-12-25T14:27:36Z",
+  "note": "Click counts for the /go/<slug> links. totals = all time, today = UTC day. Refreshed once a day by Instinct; for a live number use live_urls.",
+  "today_date": "2026-12-25",
+  "totals": {
+    "tiktok": 2,
+    "youtube": 1,
+    "facebook": 7,
+    "pinterest": 1,
+    "x": 1,
+    "quora": 1,
+    "discord": 2,
+    "email": 2
+  },
+  "today": {
+    "tiktok": 0,
+    "youtube": 0,
+    "facebook": 0,
+    "pinterest": 0,
+    "x": 0,
+    "quora": 0,
+    "discord": 0,
+    "email": 0
+  },
+  "live_urls": {
+    "tiktok": "https://abacus.jasoncameron.dev/get/fitplanpro-go/go-tiktok",
+    "youtube": "https://abacus.jasoncameron.dev/get/fitplanpro-go/go-youtube",
+    "facebook": "https://abacus.jasoncameron.dev/get/fitplanpro-go/go-facebook",
+    "pinterest": "https://abacus.jasoncameron.dev/get/fitplanpro-go/go-pinterest",
+    "x": "https://abacus.jasoncameron.dev/get/fitplanpro-go/go-x",
+    "quora": "https://abacus.jasoncameron.dev/get/fitplanpro-go/go-quora",
+    "discord": "https://abacus.jasoncameron.dev/get/fitplanpro-go/go-discord",
+    "email": "https://abacus.jasoncameron.dev/get/fitplanpro-go/go-email"
+  },
+  "links": {
+    "tiktok": "https://fitplanpro.dpdns.org/go/tiktok",
+    "youtube": "https://fitplanpro.dpdns.org/go/youtube",
+    "facebook": "https://fitplanpro.dpdns.org/go/facebook",
+    "pinterest": "https://fitplanpro.dpdns.org/go/pinterest",
+    "x": "https://fitplanpro.dpdns.org/go/x",
+    "quora": "https://fitplanpro.dpdns.org/go/quora",
+    "discord": "https://fitplanpro.dpdns.org/go/discord",
+    "email": "https://fitplanpro.dpdns.org/go/email"
+  }
+}
