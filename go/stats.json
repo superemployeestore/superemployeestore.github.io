@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T09:31:00Z",
-  "note": "Click counts for the /go/<slug> links. totals = all time, today = UTC day. Refreshed once a day by Instinct; for a live number use live_urls.",
+  "generated": "2026-12-31T09:38:00Z",
+  "note": "Retired 31 December 2026. The eight /go counters are no longer used: published links stay plain, with no tracked form, so nothing feeds these numbers. This file is the final snapshot. The totals are Instinct's own tests from 24 December, not visitors.",
   "today_date": "2026-12-31",
   "totals": {
     "tiktok": 2,
